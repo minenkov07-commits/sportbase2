@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доставка и оплата — СпортБаза</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <div class="bg-dark text-white-50 small py-1">
+    <div class="container d-flex justify-content-between">
+      <span>Москва · ежедневно 9:00–21:00</span>
+      <a class="link-light text-decoration-none" href="tel:+74950000000">+7 495 000-00-00</a>
+    </div>
+  </div>
+  <header class="navbar navbar-expand-md bg-white border-bottom sticky-top">
+    <nav class="container" aria-label="Основное меню">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">С</span> СпортБаза</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link active" href="delivery.html" aria-current="page">Доставка и оплата</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Оформить заказ</a></li>
+        </ul>
+        <form class="d-flex my-2 my-md-0 me-md-2" role="search" action="catalog.html">
+          <input class="form-control form-control-sm" type="search" name="q" placeholder="Поиск товара" aria-label="Поиск товара">
+        </form>
+        <button class="btn btn-sm btn-outline-primary position-relative" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#cart" aria-controls="cart">
+          Корзина <span class="badge rounded-pill text-bg-primary ms-1">2</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-4">
+    <nav aria-label="Хлебные крошки">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Доставка и оплата</li>
+      </ol>
+    </nav>
+    <h1 class="h2 mb-4">Доставка и оплата</h1>
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="table-responsive">
+          <table class="table table-striped align-middle">
+            <thead><tr><th scope="col">Способ</th><th scope="col">Срок</th><th scope="col">Стоимость</th></tr></thead>
+            <tbody>
+              <tr><td>Курьер по Москве</td><td>1–2 дня</td><td>350 ₽, от 5 000 ₽ бесплатно</td></tr>
+              <tr><td>Курьер по области</td><td>2–3 дня</td><td>590 ₽</td></tr>
+              <tr><td>Пункт выдачи</td><td>2–4 дня</td><td>199 ₽</td></tr>
+              <tr><td>Самовывоз со склада</td><td>в день заказа</td><td>бесплатно</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="h4 mt-4">Частые вопросы</h2>
+        <div class="accordion" id="faq">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true" aria-controls="q1">Можно ли примерить коньки или перчатки?</button></h3>
+            <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Да, курьер ждёт 15 минут. Если размер не подошёл, оплачиваете только доставку.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">Собираете ли вы велосипеды?</button></h3>
+            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Велосипед приезжает собранным на 90%. Полная сборка и настройка на складе стоит 990 ₽.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">Как вернуть товар?</button></h3>
+            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">В течение 14 дней, если товар не был в использовании и сохранена упаковка. Деньги возвращаются тем же способом, которым была оплата.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="card mb-3">
+          <div class="card-body">
+            <h2 class="h5 card-title">Способы оплаты</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item px-0">Банковской картой курьеру или на складе</li>
+              <li class="list-group-item px-0">Наличными при получении</li>
+              <li class="list-group-item px-0">Онлайн через СБП после подтверждения заказа</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card text-bg-light">
+          <div class="card-body">
+            <h2 class="h5 card-title">Склад и самовывоз</h2>
+            <p class="card-text mb-2">Москва, Варшавское шоссе, 47, вход со двора.</p>
+            <p class="card-text small text-body-secondary">Пн–Вс 9:00–21:00. Заказ хранится 3 дня.</p>
+            <a class="btn btn-outline-primary btn-sm" href="order.html">Оформить самовывоз</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white-50 mt-auto pt-4 pb-3">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <p class="text-white fw-bold mb-1">СпортБаза</p>
+          <p class="small mb-0">Учебный проект интернет-магазина спорттоваров. КР №2, Bootstrap 5.3.</p>
+        </div>
+        <div class="col-6 col-md-4">
+          <p class="text-white mb-1">Покупателям</p>
+          <ul class="list-unstyled small mb-0">
+            <li><a class="link-light" href="delivery.html">Доставка и оплата</a></li>
+            <li><a class="link-light" href="order.html">Оформить заказ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <p class="text-white mb-1">Контакты</p>
+          <p class="small mb-0">+7 495 000-00-00<br>shop@sportbaza.example</p>
+        </div>
+      </div>
+      <p class="small border-top border-secondary pt-3 mt-3 mb-0">© 2026 Миненков Н. М., ЭФБО-13-25</p>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="cartTitle">
+    <div class="offcanvas-header border-bottom">
+      <h2 class="offcanvas-title h5" id="cartTitle">Корзина</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Закрыть"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <ul class="list-group list-group-flush mb-3">
+        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+          <span>Велошлем «Трейл Про»<br><small class="text-body-secondary">1 шт.</small></span><strong>4 290 ₽</strong>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+          <span>Спортивная бутылка 750 мл<br><small class="text-body-secondary">1 шт.</small></span><strong>690 ₽</strong>
+        </li>
+      </ul>
+      <p class="small mb-1">До бесплатной доставки осталось 20 ₽</p>
+      <div class="progress mb-3" role="progressbar" aria-label="Сумма до бесплатной доставки" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-bar" style="width: 99%"></div>
+      </div>
+      <div class="d-flex justify-content-between fw-semibold mb-3"><span>Итого</span><span>4 980 ₽</span></div>
+      <a class="btn btn-primary mt-auto" href="order.html">Перейти к оформлению</a>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

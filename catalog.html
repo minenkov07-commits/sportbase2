@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — СпортБаза</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <div class="bg-dark text-white-50 small py-1">
+    <div class="container d-flex justify-content-between">
+      <span>Москва · ежедневно 9:00–21:00</span>
+      <a class="link-light text-decoration-none" href="tel:+74950000000">+7 495 000-00-00</a>
+    </div>
+  </div>
+  <header class="navbar navbar-expand-md bg-white border-bottom sticky-top">
+    <nav class="container" aria-label="Основное меню">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">С</span> СпортБаза</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="delivery.html">Доставка и оплата</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Оформить заказ</a></li>
+        </ul>
+        <form class="d-flex my-2 my-md-0 me-md-2" role="search" action="catalog.html">
+          <input class="form-control form-control-sm" type="search" name="q" placeholder="Поиск товара" aria-label="Поиск товара">
+        </form>
+        <button class="btn btn-sm btn-outline-primary position-relative" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#cart" aria-controls="cart">
+          Корзина <span class="badge rounded-pill text-bg-primary ms-1">2</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-4">
+    <nav aria-label="Хлебные крошки">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Каталог</li>
+      </ol>
+    </nav>
+    <h1 class="h2">Каталог товаров</h1>
+    <div class="alert alert-info small" role="alert">Цены указаны с учётом скидки. Товары «Под заказ» привезём за 5–7 дней.</div>
+    <div class="row g-4">
+      <aside class="col-lg-3">
+        <button class="btn btn-outline-primary w-100 d-lg-none mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#filters"
+                aria-expanded="false" aria-controls="filters">Показать фильтры</button>
+        <div class="collapse d-lg-block" id="filters">
+          <form class="card card-body">
+            <p class="fw-semibold mb-2">Категории</p>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="f0" checked><label class="form-check-label" for="f0">Велоспорт</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="f1" checked><label class="form-check-label" for="f1">Игровые виды</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="f2" checked><label class="form-check-label" for="f2">Единоборства</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="f3" checked><label class="form-check-label" for="f3">Тренажёры и фитнес</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="f4" checked><label class="form-check-label" for="f4">Зимний спорт</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="f5" checked><label class="form-check-label" for="f5">Туризм</label></div>
+            <label class="form-label mt-3" for="priceMax">Цена до: <output id="priceOut">40 000</output> ₽</label>
+            <input class="form-range" type="range" id="priceMax" min="500" max="40000" step="500" value="40000">
+            <div class="form-check form-switch mt-2">
+              <input class="form-check-input" type="checkbox" role="switch" id="onlyStock">
+              <label class="form-check-label" for="onlyStock">Только в наличии</label>
+            </div>
+            <button class="btn btn-primary mt-3" type="button">Применить</button>
+          </form>
+        </div>
+      </aside>
+      <section class="col-lg-9">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <p class="mb-0 text-body-secondary">Найдено товаров: 11</p>
+          <div class="btn-group btn-group-sm" role="group" aria-label="Сортировка">
+            <input type="radio" class="btn-check" name="sort" id="sortPop" checked>
+            <label class="btn btn-outline-secondary" for="sortPop">Популярные</label>
+            <input type="radio" class="btn-check" name="sort" id="sortCheap">
+            <label class="btn btn-outline-secondary" for="sortCheap">Сначала дешёвые</label>
+            <input type="radio" class="btn-check" name="sort" id="sortNew">
+            <label class="btn btn-outline-secondary" for="sortNew">Новинки</label>
+          </div>
+        </div>
+      <h2 class="h5 mt-4 mb-3" id="cat-0">Велоспорт <span class="badge text-bg-light border">2</span></h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/bike-400.jpg" class="card-img-top" alt="Городской велосипед «Урбан 28»" width="400" height="260" loading="lazy">
+              <span class="badge text-bg-danger position-absolute top-0 start-0 m-2">Скидка</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Велоспорт</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Городской велосипед «Урбан 28»</a></h3>
+              <p class="card-text small flex-grow-1">Стальная рама, 7 скоростей, крылья и багажник в комплекте.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">32 900 ₽</strong> <s class="text-body-secondary small">36 500 ₽</s></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Городской велосипед «Урбан 28»" data-price="32 900 ₽" data-img="images/bike.jpg" data-desc="Стальная рама, 7 скоростей, крылья и багажник в комплекте.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/helmet-400.jpg" class="card-img-top" alt="Велошлем «Трейл Про»" width="400" height="260" loading="lazy">
+              <span class="badge text-bg-info position-absolute top-0 start-0 m-2">Новинка</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Велоспорт</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Велошлем «Трейл Про»</a></h3>
+              <p class="card-text small flex-grow-1">16 вентиляционных отверстий, регулировка по обхвату 54–61 см.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">4 290 ₽</strong></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Велошлем «Трейл Про»" data-price="4 290 ₽" data-img="images/helmet.jpg" data-desc="16 вентиляционных отверстий, регулировка по обхвату 54–61 см.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <h2 class="h5 mt-4 mb-3" id="cat-1">Игровые виды <span class="badge text-bg-light border">2</span></h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/tennis-400.jpg" class="card-img-top" alt="Ракетка для большого тенниса «Эйс 100»" width="400" height="260" loading="lazy">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Игровые виды</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Ракетка для большого тенниса «Эйс 100»</a></h3>
+              <p class="card-text small flex-grow-1">Графитовая ракетка, вес 285 г, площадь головы 645 см².</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">8 750 ₽</strong></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Ракетка для большого тенниса «Эйс 100»" data-price="8 750 ₽" data-img="images/tennis.jpg" data-desc="Графитовая ракетка, вес 285 г, площадь головы 645 см².">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/ball-400.jpg" class="card-img-top" alt="Баскетбольный мяч, размер 7" width="400" height="260" loading="lazy">
+              <span class="badge text-bg-warning position-absolute top-0 start-0 m-2">Хит</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Игровые виды</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Баскетбольный мяч, размер 7</a></h3>
+              <p class="card-text small flex-grow-1">Композитная кожа, для зала и улицы.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">2 490 ₽</strong> <s class="text-body-secondary small">2 990 ₽</s></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Баскетбольный мяч, размер 7" data-price="2 490 ₽" data-img="images/ball.jpg" data-desc="Композитная кожа, для зала и улицы.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <h2 class="h5 mt-4 mb-3" id="cat-2">Единоборства <span class="badge text-bg-light border">1</span></h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/gloves-400.jpg" class="card-img-top" alt="Боксёрские перчатки 12 oz" width="400" height="260" loading="lazy">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Единоборства</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Боксёрские перчатки 12 oz</a></h3>
+              <p class="card-text small flex-grow-1">Искусственная кожа, застёжка на липучке, внутренний слой из пены.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">3 990 ₽</strong></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Боксёрские перчатки 12 oz" data-price="3 990 ₽" data-img="images/gloves.jpg" data-desc="Искусственная кожа, застёжка на липучке, внутренний слой из пены.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <h2 class="h5 mt-4 mb-3" id="cat-3">Тренажёры и фитнес <span class="badge text-bg-light border">2</span></h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/dumbbells-400.jpg" class="card-img-top" alt="Гантели разборные 2 × 10 кг" width="400" height="260" loading="lazy">
+              <span class="badge text-bg-warning position-absolute top-0 start-0 m-2">Хит</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Тренажёры и фитнес</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Гантели разборные 2 × 10 кг</a></h3>
+              <p class="card-text small flex-grow-1">Чугунные диски, хромированный гриф, замки-гайки.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">5 600 ₽</strong></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Гантели разборные 2 × 10 кг" data-price="5 600 ₽" data-img="images/dumbbells.jpg" data-desc="Чугунные диски, хромированный гриф, замки-гайки.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/mat-400.jpg" class="card-img-top" alt="Коврик для йоги 183 × 61 см" width="400" height="260" loading="lazy">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Тренажёры и фитнес</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Коврик для йоги 183 × 61 см</a></h3>
+              <p class="card-text small flex-grow-1">Толщина 6 мм, нескользящая поверхность, ремешок для переноски.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">1 890 ₽</strong></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Коврик для йоги 183 × 61 см" data-price="1 890 ₽" data-img="images/mat.jpg" data-desc="Толщина 6 мм, нескользящая поверхность, ремешок для переноски.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <h2 class="h5 mt-4 mb-3" id="cat-4">Зимний спорт <span class="badge text-bg-light border">2</span></h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/skates-400.jpg" class="card-img-top" alt="Коньки прогулочные «Лёд»" width="400" height="260" loading="lazy">
+              <span class="badge text-bg-danger position-absolute top-0 start-0 m-2">Скидка</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Зимний спорт</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Коньки прогулочные «Лёд»</a></h3>
+              <p class="card-text small flex-grow-1">Утеплённый ботинок, лезвие из нержавеющей стали.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">6 990 ₽</strong> <s class="text-body-secondary small">7 990 ₽</s></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Коньки прогулочные «Лёд»" data-price="6 990 ₽" data-img="images/skates.jpg" data-desc="Утеплённый ботинок, лезвие из нержавеющей стали.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card opacity-75">
+            <div class="position-relative">
+              <img src="images/skis-400.jpg" class="card-img-top" alt="Беговые лыжи с креплениями" width="400" height="260" loading="lazy">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Зимний спорт</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Беговые лыжи с креплениями</a></h3>
+              <p class="card-text small flex-grow-1">Длина 180 см, крепление NNN, насечка для классического хода.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">11 400 ₽</strong></p>
+                <span class="badge text-bg-secondary">Под заказ</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Беговые лыжи с креплениями" data-price="11 400 ₽" data-img="images/skis.jpg" data-desc="Длина 180 см, крепление NNN, насечка для классического хода.">Обзор</button>
+                <button class="btn btn-outline-secondary btn-sm flex-fill" type="button" disabled>Нет в наличии</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <h2 class="h5 mt-4 mb-3" id="cat-5">Туризм <span class="badge text-bg-light border">2</span></h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/backpack-400.jpg" class="card-img-top" alt="Туристический рюкзак 45 л" width="400" height="260" loading="lazy">
+              <span class="badge text-bg-info position-absolute top-0 start-0 m-2">Новинка</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Туризм</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Туристический рюкзак 45 л</a></h3>
+              <p class="card-text small flex-grow-1">Анатомическая спинка, дождевой чехол, отделение для гидратора.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">5 450 ₽</strong></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Туристический рюкзак 45 л" data-price="5 450 ₽" data-img="images/backpack.jpg" data-desc="Анатомическая спинка, дождевой чехол, отделение для гидратора.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative">
+              <img src="images/bottle-400.jpg" class="card-img-top" alt="Спортивная бутылка 750 мл" width="400" height="260" loading="lazy">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <p class="small text-body-secondary mb-1">Туризм</p>
+              <h3 class="card-title h6"><a class="text-reset text-decoration-none" href="product.html">Спортивная бутылка 750 мл</a></h3>
+              <p class="card-text small flex-grow-1">Тритан без BPA, клапан с защитой от протекания.</p>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="mb-0"><strong class="fs-5">690 ₽</strong></p>
+                <span class="badge text-bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#quickView"
+                        data-name="Спортивная бутылка 750 мл" data-price="690 ₽" data-img="images/bottle.jpg" data-desc="Тритан без BPA, клапан с защитой от протекания.">Обзор</button>
+                <button class="btn btn-primary btn-sm flex-fill" type="button" data-add>В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+        <nav class="mt-4" aria-label="Страницы каталога">
+          <ul class="pagination justify-content-center">
+            <li class="page-item disabled"><span class="page-link">Назад</span></li>
+            <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">Вперёд</a></li>
+          </ul>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal fade" id="quickView" tabindex="-1" aria-labelledby="quickTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="quickTitle">Товар</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img class="img-fluid rounded" id="quickImg" src="images/bike.jpg" alt=""></div>
+            <div class="col-md-6">
+              <p class="fs-4 fw-bold" id="quickPrice"></p>
+              <p id="quickDesc"></p>
+              <ul class="small">
+                <li>Гарантия 12 месяцев</li>
+                <li>Доставка по Москве от 1 дня</li>
+                <li>Обмен и возврат 14 дней</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a class="btn btn-outline-secondary" href="product.html">Подробнее о товаре</a>
+          <button class="btn btn-primary" type="button" data-add data-bs-dismiss="modal">В корзину</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div class="toast align-items-center text-bg-primary border-0" id="addedToast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Товар добавлен в корзину</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white-50 mt-auto pt-4 pb-3">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <p class="text-white fw-bold mb-1">СпортБаза</p>
+          <p class="small mb-0">Учебный проект интернет-магазина спорттоваров. КР №2, Bootstrap 5.3.</p>
+        </div>
+        <div class="col-6 col-md-4">
+          <p class="text-white mb-1">Покупателям</p>
+          <ul class="list-unstyled small mb-0">
+            <li><a class="link-light" href="delivery.html">Доставка и оплата</a></li>
+            <li><a class="link-light" href="order.html">Оформить заказ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <p class="text-white mb-1">Контакты</p>
+          <p class="small mb-0">+7 495 000-00-00<br>shop@sportbaza.example</p>
+        </div>
+      </div>
+      <p class="small border-top border-secondary pt-3 mt-3 mb-0">© 2026 Миненков Н. М., ЭФБО-13-25</p>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="cartTitle">
+    <div class="offcanvas-header border-bottom">
+      <h2 class="offcanvas-title h5" id="cartTitle">Корзина</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Закрыть"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <ul class="list-group list-group-flush mb-3">
+        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+          <span>Велошлем «Трейл Про»<br><small class="text-body-secondary">1 шт.</small></span><strong>4 290 ₽</strong>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+          <span>Спортивная бутылка 750 мл<br><small class="text-body-secondary">1 шт.</small></span><strong>690 ₽</strong>
+        </li>
+      </ul>
+      <p class="small mb-1">До бесплатной доставки осталось 20 ₽</p>
+      <div class="progress mb-3" role="progressbar" aria-label="Сумма до бесплатной доставки" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-bar" style="width: 99%"></div>
+      </div>
+      <div class="d-flex justify-content-between fw-semibold mb-3"><span>Итого</span><span>4 980 ₽</span></div>
+      <a class="btn btn-primary mt-auto" href="order.html">Перейти к оформлению</a>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

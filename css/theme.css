@@ -1,0 +1,98 @@
+/* Тема «СпортБаза»: цвета задаются через переменные Bootstrap, классы фреймворка не переписываются */
+:root {
+  --bs-primary: #15803d;
+  --bs-primary-rgb: 21, 128, 61;
+  --bs-link-color: #15803d;
+  --bs-link-color-rgb: 21, 128, 61;
+  --bs-link-hover-color: #166534;
+  --bs-link-hover-color-rgb: 22, 101, 52;
+  --bs-border-radius: .5rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: #15803d;
+  --bs-btn-border-color: #15803d;
+  --bs-btn-hover-bg: #166534;
+  --bs-btn-hover-border-color: #166534;
+  --bs-btn-active-bg: #14532d;
+  --bs-btn-active-border-color: #14532d;
+  --bs-btn-disabled-bg: #15803d;
+  --bs-btn-disabled-border-color: #15803d;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #15803d;
+  --bs-btn-border-color: #15803d;
+  --bs-btn-hover-bg: #15803d;
+  --bs-btn-hover-border-color: #15803d;
+  --bs-btn-active-bg: #166534;
+  --bs-btn-active-border-color: #166534;
+}
+
+.nav-pills {
+  --bs-nav-pills-link-active-bg: #15803d;
+}
+
+.pagination {
+  --bs-pagination-color: #15803d;
+  --bs-pagination-active-bg: #15803d;
+  --bs-pagination-active-border-color: #15803d;
+}
+
+.progress {
+  --bs-progress-bar-bg: #15803d;
+}
+
+.text-bg-primary {
+  background-color: #15803d !important;
+}
+
+.form-check-input:checked {
+  background-color: #15803d;
+  border-color: #15803d;
+}
+
+.form-range::-webkit-slider-thumb {
+  background-color: #15803d;
+}
+
+.form-range::-moz-range-thumb {
+  background-color: #15803d;
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: .5rem;
+  background: #15803d;
+  color: #fff;
+}
+
+.hero {
+  background: linear-gradient(90deg, rgba(10, 30, 18, .88), rgba(10, 30, 18, .35)), url("../images/hero.jpg") center / cover;
+}
+
+.category-tile {
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.category-tile:hover {
+  border-color: #15803d;
+  box-shadow: 0 .25rem .75rem rgba(21, 128, 61, .15);
+}
+
+.product-card .card-img-top {
+  aspect-ratio: 400 / 260;
+  object-fit: cover;
+}
+
+.product-card:hover {
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .08);
+}
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
